@@ -66,9 +66,12 @@ Complaint-Management-System/
 
 <img width="1912" height="906" alt="image" src="https://github.com/user-attachments/assets/c42cfeb1-bb22-4e64-80d4-c8302c3a0db4" />
 
+
 <img width="1912" height="917" alt="image" src="https://github.com/user-attachments/assets/bb00e750-b2fc-41f4-8cce-33e01b9c7407" />
 
+
 <img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/97daabe2-93fd-4604-9f20-86cd29dbd6a4" />
+
 
 ## Key Functionalities
 
@@ -98,6 +101,4 @@ B.Tech CST Student | Full Stack Developer
 * GitHub:(https://github.com/AMAN-tech-collab)
 * LinkedIn: (https://www.linkedin.com/in/aman-kumar-39abb532a/)
 
-## License
 
-This project is open-source and available under the MIT License.
